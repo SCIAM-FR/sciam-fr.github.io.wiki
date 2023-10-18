@@ -2,7 +2,7 @@ Pour lancer le serveur en local, il faut exécuter la commande `bundle exec jeky
 
 [source]
 ----
-C:\developement\gitlab-repos\sciam\blog-tech>bundle exec jekyll serve
+C:\developement\github-repos\sciam\blog-tech>bundle exec jekyll serve
 Configuration file: C:/developement/gitlab-repos/sciam/blog-tech/_config.yml
             Source: C:/developement/gitlab-repos/sciam/blog-tech
        Destination: C:/developement/gitlab-repos/sciam/blog-tech/_site
@@ -18,7 +18,7 @@ Configuration file: C:/developement/gitlab-repos/sciam/blog-tech/_config.yml
                     done in 3.101 seconds.
   Please add the following to your Gemfile to avoid polling for changes:
     gem 'wdm', '>= 0.1.0' if Gem.win_platform?
- Auto-regeneration: enabled for 'C:/developement/gitlab-repos/sciam/blog-tech'
+ Auto-regeneration: enabled for 'C:/developement/github-repos/sciam/blog-tech'
     Server address: http://127.0.0.1:4000/blog-tech/
   Server running... press ctrl-c to stop.
 ----
