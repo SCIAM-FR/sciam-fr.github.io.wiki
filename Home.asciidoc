@@ -1,0 +1,61 @@
+&nbsp;
+
+== Wiki du Blog Tech Sciam
+
+Les sources sont dans un dépôt privé sur le GitLab de Sciam
+
+Le blog utilise Jekyll pour générer un site web statique
+
+&nbsp;
+
+== La contribution sur le contenu du blog
+
+Il y a 2 façons de continuer sur ce blog :
+
+- Une méthode basique qui ne nécessite pas d'installer des logiciels sur son poste de travail. Néanmoins, la connaissance basique de l'utilisation des Merge Request Gitlab et du language Asciidoc sera nécessaire;
+- Une méthode avancée, permettant une génération en sur votre machine locale du blog et nécessitant l'installation des pré-requis Jekyll.
+
+La méthode basique utilise l'interface de Gitlab pour créer son contenu. Pour utiliser cette méthode vivement recommandée si vous n'êtes pas développeur, rendez-vous sur cette page.
+
+En ce qui concerne la méthode avancée, avant de pouvoir contribuer, il faut link:#user-content-linstallation-en-local[installer les requis] et link:#user-content-le-projet-en-local[cloner le projet en local]
+
+Pour la contribution avancée, link:Guide-de-contribution[suivez le guide]
+
+&nbsp;
+
+== La publication sur le blog
+
+Elle est composée de deux étapes majeures : 
+
+* link:La-relecture-d'un-article[La relecture] par le ou les relecteurs
+* Le merge de la MR pour publier le contenu par la CI
+
+
+&nbsp;
+
+== [[installation]]L'installation en local
+
+Les requis sont : 
+
+* Avoir un compte Gitlab
+
+** Demander à être invité dans l’organisation SCIAM-FR sous Github en donnant son userid ou son email Gitlab à Antoine Sabot-Durant.
+** Accepter l’invitation
+
+* Un éditeur de texte
+
+* Git
+
+* Ruby
+
+** link:Installation-sous-Windows[Installation sous Windows]
+** link:Installation-sous-Mac[Installation sous Mac]
+
+&nbsp;
+
+== Le projet en local
+
+* link:Le-clonage-du-projet-en-local[Le clonage du projet en local]
+* link:Le-contenu-du-projet[Le contenu du projet]
+* link:Installation-des-extensions[L’installation d’extensions]
+* link:Executer-le-serveur-en-local[L'exécution du serveur en local]
