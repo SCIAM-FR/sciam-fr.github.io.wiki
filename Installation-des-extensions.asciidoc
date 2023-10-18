@@ -1,0 +1,31 @@
+
+Il faut installer la ou les extensions requises :
+
+* soit la première fois
+* soit parce qu’un ou plusieurs sont manquantes
+
+[source]
+----
+C:\developement\gitlab-repos\sciam\blog-tech>bundle exec jekyll serve
+Could not find gem 'rake-jekyll' in locally installed gems.
+Run `bundle install` to install missing gems.
+----
+
+Il faut exécuter la commande `bundle install` dans le répertoire du projet
+
+[source]
+----
+C:\developement\gitlab-repos\sciam\blog-tech>bundle install
+Fetching gem metadata from https://rubygems.org/..........
+Resolving dependencies...
+Fetching rake 10.5.0
+Installing rake 10.5.0
+Using bundler 2.3.25
+Using colorator 1.1.0
+Using rouge 4.0.0
+...
+Fetching jekyll-asciidoc 3.0.0
+Installing jekyll-asciidoc 3.0.0
+Bundle complete! 4 Gemfile dependencies, 34 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+----
