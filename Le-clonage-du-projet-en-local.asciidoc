@@ -1,0 +1,15 @@
+Utiliser la commande `git clone https://github.com/SCIAM-FR/sciam-fr.github.io.git`
+
+[source]
+----
+C:\developement\github-repos\sciam>git clone https://github.com/SCIAM-FR/sciam-fr.github.io.git
+Cloning into 'blog-tech'...
+remote: Enumerating objects: 65, done.
+remote: Counting objects: 100% (65/65), done.
+remote: Compressing objects: 100% (62/62), done.
+remote: Total 65 (delta 20), reused 0 (delta 0), pack-reused 0
+Receiving objects: 100% (65/65), 4.35 MiB | 30.94 MiB/s, done.
+Resolving deltas: 100% (20/20), done.
+
+C:\developement\github-repos\sciam>cd blog-tech
+----
