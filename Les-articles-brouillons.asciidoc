@@ -1,0 +1,13 @@
+Il est possible de définir articles comme brouillon (draft).
+
+Il faut mettre les articles dans le sous-répertoire `_drafts`.
+
+Le nom du fichier d’un article brouillon ne doit pas être préfixé par la date de publication : la date de publication utilisée sera celle de dernière modification du fichier.
+
+Pour que Jekyll publie les brouillons dans le site statique générer, il faut lancer Jekyll avec l’option `--draft`
+
+[source]
+----
+C:\developement\gitlab-repos\sciam\blog-tech>bundle exec jekyll serve -t +
+--draft
+----
