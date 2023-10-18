@@ -1,0 +1,33 @@
+
+L’arborescence du projet est composée :
+
+[width="100%",cols="33%,67%",options="header",]
+|===
+|Répertoire/fichier  |Rôle
+|.gitignore |Fichier à ignorer par Git
+|.gitlab-ci.yml |Configuration de la CI de GitLab
+|.jekyll-cache |Répertoire utilisé par Jekyll
+|authors.html |Page qui affiche les auteurs
+|Css |Répertoire contenant les feuilles de style CSS
+|Gemfile |Liste des extensions
+|Gemfile.lock |
+|images |Répertoire qui contient les images affichées par le site
+|Images/authors |Répertoire qui contient les photos des auteurs
+|Images/generated |Répertoire qui contient les images générées par PlantUml, Ditaa,…
+|Images/vignettes |Répertoire qui contient les vignettes des articles
+|index.html |Page d’accueil
+|js |Répertoire
+|LICENSE.adoc |
+|Rakefile |
+|README.adoc |
+|tags.html |Page qui affiche les tags
+|_config-gitlab.yml |Configuration pour Gitlab
+|_config.yml |Fichier de configuration Jekyll
+|_data |Répertoire contenant les données
+|_data/authors.yml |Fichier contenant les infos sur les auteurs
+|_includes |Répertoire contenant des portions de code HTML embarquables
+|_layouts |Répertoire contenant les layouts de page
+|_plugins |Répertoire contenant des plugins codé en Ruby
+|_posts |Répertoire contenant les articles
+|_site |Répertoire contenant le site statique généré
+|===
