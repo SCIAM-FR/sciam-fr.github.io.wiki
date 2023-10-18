@@ -5,7 +5,7 @@ L’arborescence du projet est composée :
 |===
 |Répertoire/fichier  |Rôle
 |.gitignore |Fichier à ignorer par Git
-|.gitlab-ci.yml |Configuration de la CI de GitLab
+|.github |Configuration de la CI de GitHub
 |.jekyll-cache |Répertoire utilisé par Jekyll
 |authors.html |Page qui affiche les auteurs
 |Css |Répertoire contenant les feuilles de style CSS
