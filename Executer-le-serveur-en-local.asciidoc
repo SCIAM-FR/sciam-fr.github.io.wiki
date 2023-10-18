@@ -1,0 +1,30 @@
+Pour lancer le serveur en local, il faut exécuter la commande `bundle exec jekyll serve` dans le répertoire du projet local.
+
+[source]
+----
+C:\developement\gitlab-repos\sciam\blog-tech>bundle exec jekyll serve
+Configuration file: C:/developement/gitlab-repos/sciam/blog-tech/_config.yml
+            Source: C:/developement/gitlab-repos/sciam/blog-tech
+       Destination: C:/developement/gitlab-repos/sciam/blog-tech/_site
+ Incremental build: disabled. Enable with --incremental
+      Generating...
+         AutoPages: Generating authors pages
+      Author Pages: Generated autopages for 4 author(s)
+       Jekyll Feed: Generating feed for posts
+         AutoPages: Generating tags pages
+         AutoPages: categories pages are disabled/not configured in site.config.
+         AutoPages: collections pages are disabled/not configured in site.config.
+        Pagination: Complete, processed 13 pagination page(s)
+                    done in 3.101 seconds.
+  Please add the following to your Gemfile to avoid polling for changes:
+    gem 'wdm', '>= 0.1.0' if Gem.win_platform?
+ Auto-regeneration: enabled for 'C:/developement/gitlab-repos/sciam/blog-tech'
+    Server address: http://127.0.0.1:4000/blog-tech/
+  Server running... press ctrl-c to stop.
+----
+
+Sous Linux/macOS, il est possible d'exécuter le script `runServer.sh` à la racine du projet.
+
+Sous Windows, il est possible d'exécuter le script `runServer.bat` à la racine du projet.
+
+Une fois le serveur démarré, le contenu du blog est accessible à l'url http://localhost:4000/
