@@ -1,0 +1,62 @@
+== Installation de Ruby+DevKit
+
+Ouvrir l’url https://rubyinstaller.org/downloads/ dans un navigateur
+
+Télécharger https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-3.1.2-1/rubyinstaller-devkit-3.1.2-1-x64.exe[Ruby+Devkit 3.1.2-1 (x64)]
+
+Exécuter le .exe télécharger et suivre l'assistant : 
+
+* Accepter la licence et cliquer sur « Next »
+* Cliquer sur « Install »
+* Cliquer sur « Next »
+* Laisser la case à cocher cochée et cliquer sur « Finish »
+* Saisir 3 et Entrée
+* Appuyer sur Entrée
+
+&nbsp;
+
+== Installation de Jekyll
+
+Ouvrir une nouvelle boite de commandes DOS
+
+Exécuter la commande : `gem install jekyll bundler`
+
+[source]
+----
+C:\>gem install jekyll bundler
+Fetching rouge-4.0.0.gem
+Fetching pathutil-0.16.2.gem
+Fetching mercenary-0.4.0.gem
+Fetching forwardable-extended-2.6.0.gem
+Fetching unicode-display_width-2.3.0.gem
+Fetching safe_yaml-1.0.5.gem
+Fetching webrick-1.7.0.gem
+Fetching terminal-table-3.0.2.gem
+Fetching liquid-4.0.3.gem
+...
+Fetching bundler-2.3.25.gem
+Successfully installed bundler-2.3.25
+Parsing documentation for bundler-2.3.25
+Installing ri documentation for bundler-2.3.25
+Done installing documentation for bundler after 0 seconds
+28 gems installed
+----
+
+Vérifier en utilisant la commande
+
+[source]
+----
+C:\>jekyll -v
+jekyll 4.3.1
+----
+
+&nbsp;
+
+== Troubleshooting
+
+_Sur git bash avec Ruby 3.1.3p185_ j'ai du installer manuellement plus de packages pour que la commande jekyll réponde correctement: 
+
+[source]
+----
+gem install jekyll bundler rake-jekyll wdm asciidoctor-diagram jekyll-asciidoc jekyll bundler jekyll-paginate-v2 jekyll-auto-authors liquid_reading_time liquid_pluralize jekyll-feed jekyll-sitemap jekyll-seo-tag jekyll-toc
+----
