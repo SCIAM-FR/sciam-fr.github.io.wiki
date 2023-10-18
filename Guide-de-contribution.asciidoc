@@ -1,0 +1,48 @@
+Cette page propose un guide pour contribuer sur le contenu du blog
+
+&nbsp;
+
+== 1) Créer une branche dans une copie locale du projet
+
+&nbsp;
+
+== 2) Rédiger l'article
+
+Le blog est composé d'articles rédigeables dans deux formats :
+
+* link:Ajouter-un-article-en-Markdown[Rédiger un article en Markdown]
+* link:Ajouter-un-article-en-Asciidoc[Rédiger un article en AsciiDoc]
+
+Les articles peuvent être des link:Les-articles-brouillons[brouillons]
+
+&nbsp;
+
+== 3) Ajouter l'auteur si nécessaire
+
+Il est aussi possible d'link:Ajouter-un-auteur[ajouter un auteur]
+
+&nbsp;
+
+== 4) Relire l'article
+
+Une fois la rédaction terminée, il faut relire l'article en tenant compte des règles de link:La-relecture-d'un-article[relecture].
+
+La relecture est tout aussi importante que la rédaction elle-même.
+
+&nbsp;
+
+== 5) Commiter et pousser les modifications
+
+Une fois la relecture terminée, il faut commiter et pousser les modifications.
+
+&nbsp;
+
+== 6) Créer une Merge Request sur le commit
+
+Sélectionner la description "revue_article"
+
+Modifier le template pour ajouter le ou les relecteurs
+
+La ou les personnes indiquées dans le template recevront un mail
+
+Le merge ne pourra être fait que par un des commiters du projet une fois que toutes les relectures ont été validées
