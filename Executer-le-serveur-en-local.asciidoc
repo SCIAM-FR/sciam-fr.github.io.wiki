@@ -1,4 +1,13 @@
-Pour lancer le serveur en local, il faut exécuter la commande `bundle exec jekyll serve` dans le répertoire du projet local.
+Pour lancer le serveur en local :
+
+- Lancez le processus de build de Tailwind. Cela permettra de scanner vos fichiers de template pour les classes CSS et de build automatiquement votre fichier CSS.
+
+[source]
+----
+npx tailwindcss -i ./src/input.css -o ./src/output.css --watch
+----
+
+- il faut exécuter la commande `bundle exec jekyll serve` dans le répertoire du projet local.
 
 [source]
 ----
