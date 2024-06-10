@@ -18,9 +18,13 @@ L’arborescence du projet est composée :
 |index.html |Page d’accueil
 |js |Répertoire
 |LICENSE.adoc |
+|news.html |Page qui affiche les articles liés au « sujet d'actualité »
+|posts.html |Page qui affiche les articles liés aux catégories
 |Rakefile |
 |README.adoc |
+|search.html |Page qui affiche les résultats de la recherche
 |tags.html |Page qui affiche les tags
+|tailwind.config.js |Configuration pour Tailwindcss
 |_config-gitlab.yml |Configuration pour Gitlab
 |_config.yml |Fichier de configuration Jekyll
 |_data |Répertoire contenant les données
