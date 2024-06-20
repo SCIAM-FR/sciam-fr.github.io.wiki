@@ -4,7 +4,7 @@ Pour lancer le serveur en local :
 
 [source]
 ----
-npx tailwindcss -i ./src/input.css -o ./src/output.css --watch
+npx tailwindcss -i ./css/styles.css -o ./css/output.css --watch
 ----
 
 - il faut exécuter la commande `bundle exec jekyll serve` dans le répertoire du projet local.
