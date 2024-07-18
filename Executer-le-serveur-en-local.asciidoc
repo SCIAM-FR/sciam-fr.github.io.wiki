@@ -4,7 +4,7 @@ Pour lancer le serveur en local :
 
 [source]
 ----
-nom Install
+npm Install
 ----
 
 - il faut exécuter la commande `bundle exec jekyll serve` dans le répertoire du projet local.
