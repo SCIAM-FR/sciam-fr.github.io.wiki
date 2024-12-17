@@ -19,7 +19,7 @@ Exécuter le .exe télécharger et suivre l'assistant :
 
 Ouvrir une nouvelle boite de commandes DOS
 
-Exécuter la commande : `gem install jekyll bundler`
+Exécuter la commande : `gem install jekyll 'bundler:2.3.25'`
 
 [source]
 ----
