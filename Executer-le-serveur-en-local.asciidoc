@@ -1,6 +1,7 @@
 Pour lancer le serveur en local :
 
-- Lancez l'installation des package mode pour tailwind.
+- Pour ceux qui n'auraient pas java et node, veillez à les installer respectivement via [Oracle](https://www.oracle.com/java/technologies/downloads/?er=221886#java21) (par exemple, JDK 21) et [node](https://nodejs.org/fr)
+- Lancez l'installation des package node pour tailwind.
 
 [source]
 ----
