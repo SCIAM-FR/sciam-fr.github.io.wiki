@@ -1,6 +1,6 @@
 Pour lancer le serveur en local :
 
-- Pour ceux qui n'auraient pas java et node, veillez à les installer respectivement via [Oracle](https://www.oracle.com/java/technologies/downloads/?er=221886#java21) (par exemple, JDK 21) et [node](https://nodejs.org/fr)
+- Pour ceux qui n'auraient pas java et node, veillez à les installer respectivement via https://www.oracle.com/java/technologies/downloads/?er=221886#java21[Oracle] (par exemple, JDK 21) et https://nodejs.org/fr[node].
 - Lancez l'installation des package node pour tailwind.
 
 [source]
